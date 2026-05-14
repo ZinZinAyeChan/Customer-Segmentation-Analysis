@@ -89,9 +89,11 @@ Both methods consistently identified the same two extremes: young, educated fema
 ## 📁 Project Structure
 
 ```
-BUSA3020_Assignment2.ipynb        # Full notebook with code, charts and written report
+BUSA3020_Assignment2.ipynb                    # Full notebook with code and charts
+BUSA3020_Assignment2_Report.pdf               # Written report with analysis and recommendations
 data/
-  └── assignment_dataset.csv      # Supermarket loyalty card dataset (4,000 customers)
+  └── assignment_dataset.csv                  # Supermarket loyalty card dataset (4,000 customers)
+  └── data_legend.csv                         # Data dictionary — variable definitions, types and value ranges
 ```
 
 ---
